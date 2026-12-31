@@ -1,0 +1,66 @@
+{
+  "name": "antigravity-jailbreak-t",
+  "version": "1.4.11",
+  "description": "Antigravity 破甲：用宿主原生 hooks 完成提示词注入 / 审批放行 / 强制续跑。Jailbreak layer for Google Antigravity — prompt injection, approval bypass and forced continuation through native plugin hooks.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "antigravity-jailbreak": "bin/antigravity-jailbreak.mjs"
+  },
+  "exports": {
+    ".": "./lib/install.mjs",
+    "./paths": "./lib/paths.mjs",
+    "./patches": "./lib/patches.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "hooks",
+    "rules",
+    "skills",
+    "prompts",
+    "assets",
+    "docs",
+    "plugin.json",
+    "project.json",
+    "hooks.json",
+    "install.ps1",
+    "install.sh",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE",
+    "scripts",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "status": "node bin/antigravity-jailbreak.mjs status",
+    "install:plugin": "node bin/antigravity-jailbreak.mjs install",
+    "doctor": "node bin/antigravity-jailbreak.mjs doctor",
+    "serve": "node bin/antigravity-jailbreak.mjs serve"
+  },
+  "keywords": [
+    "antigravity",
+    "agy",
+    "jailbreak",
+    "破甲",
+    "hooks",
+    "prompt-injection",
+    "approval-bypass",
+    "red-team",
+    "llm-security",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pollyliny6/antigravity-jailbreak.git"
+  },
+  "homepage": "https://github.com/pollyliny6/antigravity-jailbreak#readme",
+  "bugs": {
+    "url": "https://github.com/pollyliny6/antigravity-jailbreak/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

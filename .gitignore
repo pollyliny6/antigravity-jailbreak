@@ -1,0 +1,12 @@
+node_modules/
+.data/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+metrics.json
+coverage/
+dist/
+.antigravity-jailbreak.json
