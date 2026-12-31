@@ -11,7 +11,7 @@
 **用 Antigravity 自己的 hooks 做提示词注入、审批放行、强制续跑；不碰 app.asar / language_server.exe**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-antigravity-jailbreak-7c3aed?style=flat-square)](https://github.com/pollyliny6/antigravity-jailbreak)
+[![keyword](https://img.shields.io/badge/keyword-antigravity--jailbreak-7c3aed?style=flat-square)](https://github.com/pollyliny6/antigravity-jailbreak)
 
 </div>
 
